@@ -1,4 +1,9 @@
 .venv/
 data/
-results/
+results/gifs/alley_2_clean
+results/gifs/alley_2_final
+results/gifs/ambush_4_clean
+results/gifs/ambush_4_final
+results/gifs/market_6_clean
+results/gifs/market_6_final
 .ipynb_checkpoints/
